@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b3a5c"/>
+      <stop offset="0.45" stop-color="#072a47"/>
+      <stop offset="1" stop-color="#041c30"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#sea)"/>
+  <path d="M0 26 q50 -14 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="rgba(159,216,240,0.5)" stroke-width="3"/>
+  <g fill="none" stroke="#9fd8f0">
+    <circle cx="120" cy="270" r="10" stroke-width="2.5" opacity="0.8"/>
+    <circle cx="168" cy="205" r="7" stroke-width="2.2" opacity="0.7"/>
+    <circle cx="142" cy="140" r="4.5" stroke-width="2" opacity="0.6"/>
+    <circle cx="1075" cy="250" r="12" stroke-width="2.5" opacity="0.8"/>
+    <circle cx="1020" cy="180" r="7" stroke-width="2.2" opacity="0.7"/>
+    <circle cx="1048" cy="115" r="4.5" stroke-width="2" opacity="0.6"/>
+    <circle cx="235" cy="300" r="5" stroke-width="2" opacity="0.5"/>
+    <circle cx="960" cy="305" r="5" stroke-width="2" opacity="0.5"/>
+  </g>
+  <text x="600" y="118" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" letter-spacing="10" fill="#9fd8f0">安徽芜湖 · 长江边</text>
+  <text x="600" y="205" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="82" font-weight="800" fill="#e3f2fb">Better Man</text>
+  <text x="600" y="262" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" fill="#b8d9ec">Tender-Star — 不是程序员，实测 AI 工具的人</text>
+  <path d="M0 330 q75 -22 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 L1200 360 L0 360 Z" fill="rgba(159,216,240,0.18)"/>
+</svg>
