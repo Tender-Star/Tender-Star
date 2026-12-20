@@ -25,6 +25,8 @@ Agent、记忆系统、Skill 和 MCP，每天读一点、动手测一条。
 
 ### ⚓ 正在做的
 
+- [draft-duel](https://github.com/Tender-Star/draft-duel) — Cloud9 x JetBrains 黑客松小游戏：90 秒选秀预测，[在线试玩](https://tender-star.github.io/draft-duel/)
+- [dusk-courier-flight](https://github.com/Tender-Star/dusk-courier-flight) — make.fun 飞行小游戏：黄昏信使
 - [robot-bread-entry](https://github.com/Tender-Star/robot-bread-entry) — make.fun 赏金：小机器人烤面包
 - 小红书图文与视频 — AI 工具实测、游戏陪跑、签到省钱
 
